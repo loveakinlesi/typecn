@@ -13,13 +13,11 @@ import {
   type VariantSpec,
 } from "../src/registry/variants.ts";
 
-const SYSTEM_SANS =
-  'ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif';
-
+// Font roles default to the project's sans font; map your typefaces here.
 const fontRoles: Record<string, string> = {
-  "--font-display": SYSTEM_SANS,
-  "--font-heading": SYSTEM_SANS,
-  "--font-body": SYSTEM_SANS,
+  "--font-display": "var(--font-sans)",
+  "--font-heading": "var(--font-sans)",
+  "--font-body": "var(--font-sans)",
 };
 
 const theme: Record<string, string> = { ...fontRoles };
@@ -71,10 +69,13 @@ const registry = {
       description:
         "TypeCN typography primitive: 19 variants, fluid sizes and Tailwind v4 tokens.",
       files: [{ path: "src/registry/typecn/text.tsx", type: "registry:ui" }],
-      css: {
-        "@theme static": theme,
-        "@layer components": components,
+      // shadcn writes cssVars.theme into the project's @theme block.
+      cssVars: {
+        theme: Object.fromEntries(
+          Object.entries(theme).map(([k, val]) => [k.slice(2), val]),
+        ),
       },
+      css: { "@layer components": components },
     },
   ],
 };
