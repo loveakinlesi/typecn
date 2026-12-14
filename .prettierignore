@@ -1,0 +1,7 @@
+.next
+node_modules
+public/r
+pnpm-lock.yaml
+src/registry/typecn/typecn.css
+registry.json
+docs

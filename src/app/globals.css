@@ -1,0 +1,67 @@
+@import "tailwindcss";
+@import "../registry/typecn/typecn.css";
+
+/* Site palette (TypeCN design-system artifact). Colour is not a TypeCN token. */
+:root {
+  --surface: #ffffff;
+  --surface-sunken: #f4f4f5;
+  --line: #e4e4e7;
+  --ink: #111113;
+  --ink-muted: #5f6672;
+  --accent: #c2410c;
+  --on-accent: #ffffff;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --surface: #0f0f11;
+    --surface-sunken: #1a1a1d;
+    --line: #2e2e33;
+    --ink: #f4f4f5;
+    --ink-muted: #a1a1aa;
+    --accent: #fb923c;
+    --on-accent: #111113;
+  }
+}
+
+@theme inline {
+  --color-surface: var(--surface);
+  --color-sunken: var(--surface-sunken);
+  --color-line: var(--line);
+  --color-ink: var(--ink);
+  --color-muted-foreground: var(--ink-muted);
+  --color-accent: var(--accent);
+  --color-on-accent: var(--on-accent);
+}
+
+/* Font roles mapped to this site's typefaces. */
+:root {
+  --font-display:
+    var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+  --font-heading:
+    var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+  --font-body: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
+}
+
+html {
+  color-scheme: light dark;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--surface);
+  color: var(--ink);
+  font-family: var(--font-body);
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--on-accent);
+}
