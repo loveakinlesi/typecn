@@ -9,7 +9,7 @@ primitive and Tailwind CSS v4 tokens, all installed into your project as source.
 ## Install
 
 ```bash
-npx shadcn@latest add https://<site>/r/text.json
+npx shadcn@latest add https://typecn.dev/r/text.json
 ```
 
 ```tsx
