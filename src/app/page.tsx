@@ -239,7 +239,9 @@ export default function Home() {
                   <Text as="p" variant={r.variant}>
                     {r.sample}
                   </Text>
-                  <span className="text-sm text-muted-foreground">{r.use}</span>
+                  <Text variant="body-sm" className="text-muted-foreground">
+                    {r.use}
+                  </Text>
                 </div>
               ))}
             </div>
@@ -375,8 +377,10 @@ export default function Home() {
                 >
                   {m.when}
                 </span>
-                <span className="font-semibold">{m.title}</span>
-                <span className="text-sm text-muted-foreground">{m.body}</span>
+                <Text variant="subtitle-sm">{m.title}</Text>
+                <Text variant="body-sm" className="text-muted-foreground">
+                  {m.body}
+                </Text>
               </li>
             ))}
           </ol>

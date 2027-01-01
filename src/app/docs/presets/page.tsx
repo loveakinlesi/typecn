@@ -9,7 +9,9 @@ export default function Presets() {
         variant. Fluid sizes adapt automatically as the viewport changes.
       </Intro>
       <section className="space-y-5 border-t border-line py-6">
-        <h2 className="font-mono text-accent">hero</h2>
+        <Text as="h2" variant="compact-md" className="font-mono text-accent">
+          hero
+        </Text>
         <div>
           <Text as="h2" variant="display-sm">
             The quick brown fox
@@ -22,7 +24,9 @@ export default function Presets() {
         />
       </section>
       <section className="space-y-5 border-t border-line py-6">
-        <h2 className="font-mono text-accent">h1</h2>
+        <Text as="h2" variant="compact-md" className="font-mono text-accent">
+          h1
+        </Text>
         <div>
           <Text as="h2" variant="title-1-lg">
             The quick brown fox
@@ -35,7 +39,9 @@ export default function Presets() {
         />
       </section>
       <section className="space-y-5 border-t border-line py-6">
-        <h2 className="font-mono text-accent">h2</h2>
+        <Text as="h2" variant="compact-md" className="font-mono text-accent">
+          h2
+        </Text>
         <div>
           <Text as="h2" variant="title-2-lg">
             The quick brown fox
@@ -48,7 +54,9 @@ export default function Presets() {
         />
       </section>
       <section className="space-y-5 border-t border-line py-6">
-        <h2 className="font-mono text-accent">h3</h2>
+        <Text as="h2" variant="compact-md" className="font-mono text-accent">
+          h3
+        </Text>
         <div>
           <Text as="h3" variant="title-3-lg">
             The quick brown fox
@@ -61,7 +69,9 @@ export default function Presets() {
         />
       </section>
       <section className="space-y-5 border-t border-line py-6">
-        <h2 className="font-mono text-accent">h4</h2>
+        <Text as="h2" variant="compact-md" className="font-mono text-accent">
+          h4
+        </Text>
         <div>
           <Text as="h4" variant="title-4-lg">
             The quick brown fox
@@ -74,7 +84,9 @@ export default function Presets() {
         />
       </section>
       <section className="space-y-5 border-t border-line py-6">
-        <h2 className="font-mono text-accent">h5</h2>
+        <Text as="h2" variant="compact-md" className="font-mono text-accent">
+          h5
+        </Text>
         <div>
           <Text as="h5" variant="subtitle-lg">
             The quick brown fox
@@ -87,7 +99,9 @@ export default function Presets() {
         />
       </section>
       <section className="space-y-5 border-t border-line py-6">
-        <h2 className="font-mono text-accent">h6</h2>
+        <Text as="h2" variant="compact-md" className="font-mono text-accent">
+          h6
+        </Text>
         <div>
           <Text as="h6" variant="subtitle-sm">
             The quick brown fox
@@ -100,7 +114,9 @@ export default function Presets() {
         />
       </section>
       <section className="space-y-5 border-t border-line py-6">
-        <h2 className="font-mono text-accent">body</h2>
+        <Text as="h2" variant="compact-md" className="font-mono text-accent">
+          body
+        </Text>
         <div>
           <Text as="p" variant="body-md">
             The quick brown fox jumps over the lazy dog.
@@ -113,7 +129,9 @@ export default function Presets() {
         />
       </section>
       <section className="space-y-5 border-t border-line py-6">
-        <h2 className="font-mono text-accent">lead</h2>
+        <Text as="h2" variant="compact-md" className="font-mono text-accent">
+          lead
+        </Text>
         <div>
           <Text as="p" variant="body-lg">
             A field guide to urban wildlife.
@@ -126,7 +144,9 @@ export default function Presets() {
         />
       </section>
       <section className="space-y-5 border-t border-line py-6">
-        <h2 className="font-mono text-accent">caption</h2>
+        <Text as="h2" variant="compact-md" className="font-mono text-accent">
+          caption
+        </Text>
         <div>
           <Text as="small" variant="caption-md">
             Plate 3. Red fox at dusk.
@@ -139,7 +159,9 @@ export default function Presets() {
         />
       </section>
       <section className="space-y-5 border-t border-line py-6">
-        <h2 className="font-mono text-accent">label</h2>
+        <Text as="h2" variant="compact-md" className="font-mono text-accent">
+          label
+        </Text>
         <div>
           <Text as="label" variant="compact-md">
             Email address

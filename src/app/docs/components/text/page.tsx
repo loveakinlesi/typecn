@@ -1,3 +1,4 @@
+import { Text } from "@/registry/typecn/text";
 import { Intro, Code } from "../../shared";
 export const metadata = { title: "Text" };
 export default function ComponentPage() {
@@ -22,8 +23,12 @@ export default function ComponentPage() {
         ],
       ].map(([name, description]) => (
         <section key={name} className="border-t border-line pt-5">
-          <h2 className="font-mono text-accent">{name}</h2>
-          <p className="mt-2">{description}</p>
+          <Text as="h2" variant="compact-md" className="font-mono text-accent">
+            {name}
+          </Text>
+          <Text as="p" className="mt-2">
+            {description}
+          </Text>
         </section>
       ))}
       <Code

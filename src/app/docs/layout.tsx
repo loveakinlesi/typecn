@@ -1,3 +1,4 @@
+import { Text } from "@/registry/typecn/text";
 import Link from "next/link";
 import { SiteHeader, SiteFooter } from "@/components/site-chrome";
 const links = [
@@ -18,9 +19,15 @@ export default function Layout({ children }: { children: React.ReactNode }) {
           className="flex flex-wrap gap-x-5 gap-y-3 text-muted-foreground lg:flex-col lg:items-start"
         >
           {links.map(([href, label]) => (
-            <Link key={href} href={href} className="hover:text-accent">
+            <Text
+              as={Link}
+              variant="body-sm"
+              key={href}
+              href={href}
+              className="hover:text-accent"
+            >
               {label}
-            </Link>
+            </Text>
           ))}
         </nav>
         <article className="min-w-0 space-y-7 [overflow-wrap:anywhere]">

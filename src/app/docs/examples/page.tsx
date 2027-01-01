@@ -9,14 +9,18 @@ export default function Examples() {
         work in plain HTML and React.
       </Intro>
       <section className="space-y-5 border-t border-line py-6">
-        <h2 className="font-mono text-accent">Tailwind</h2>
+        <Text as="h2" variant="compact-md" className="font-mono text-accent">
+          Tailwind
+        </Text>
         <div>
           <h2 className="text-title-2-lg">Dashboard</h2>
         </div>
         <Code value={'<h2 className="text-title-2-lg">Dashboard</h2>'} />
       </section>
       <section className="space-y-5 border-t border-line py-6">
-        <h2 className="font-mono text-accent">Variant</h2>
+        <Text as="h2" variant="compact-md" className="font-mono text-accent">
+          Variant
+        </Text>
         <div>
           <Text as="span" variant="title-3-lg">
             Dashboard
@@ -25,7 +29,9 @@ export default function Examples() {
         <Code value={'<Text as="span" variant="title-3-lg">Dashboard</Text>'} />
       </section>
       <section className="space-y-5 border-t border-line py-6">
-        <h2 className="font-mono text-accent">Semantics</h2>
+        <Text as="h2" variant="compact-md" className="font-mono text-accent">
+          Semantics
+        </Text>
         <div>
           <Text as="h3" variant="title-1-sm">
             Dashboard
@@ -34,7 +40,9 @@ export default function Examples() {
         <Code value={'<Text as="h3" variant="title-1-sm">Dashboard</Text>'} />
       </section>
       <section className="space-y-5 border-t border-line py-6">
-        <h2 className="font-mono text-accent">Responsive</h2>
+        <Text as="h2" variant="compact-md" className="font-mono text-accent">
+          Responsive
+        </Text>
         <div>
           <Text as="h2" variant="title-1-lg">
             Dashboard
@@ -43,7 +51,9 @@ export default function Examples() {
         <Code value={'<Text as="h2" variant="title-1-lg">Dashboard</Text>'} />
       </section>
       <section className="space-y-5 border-t border-line py-6">
-        <h2 className="font-mono text-accent">Override</h2>
+        <Text as="h2" variant="compact-md" className="font-mono text-accent">
+          Override
+        </Text>
         <div>
           <Text as="p" variant="body-lg" className="italic">
             Dashboard
@@ -56,7 +66,9 @@ export default function Examples() {
         />
       </section>
       <section className="space-y-5 border-t border-line py-6">
-        <h2 className="font-mono text-accent">Link</h2>
+        <Text as="h2" variant="compact-md" className="font-mono text-accent">
+          Link
+        </Text>
         <div>
           <Text
             as="a"

@@ -51,6 +51,23 @@ describe("variants", () => {
     }
   });
 
+  it("ships the website component and its typography settings in the registry", () => {
+    const item = JSON.parse(readFileSync("public/r/text.json", "utf8"));
+    expect(item.files[0].content).toBe(
+      readFileSync("src/registry/typecn/text.tsx", "utf8"),
+    );
+    for (const name of variantNames) {
+      const v = variants[name];
+      const key = `text-${name}`;
+      expect(item.cssVars.theme).toMatchObject({
+        [key]: sizeValue(v),
+        [`${key}--line-height`]: v.leading,
+        [`${key}--letter-spacing`]: v.tracking,
+        [`${key}--font-weight`]: String(v.weight),
+      });
+    }
+  });
+
   it("matches the v0.1 clamp() formulas", () => {
     expect(sizeValue(variants["display-lg"])).toBe(
       "clamp(3rem, 2rem + 4.4444vw, 6rem)",

@@ -1,3 +1,4 @@
+import { Text } from "@/registry/typecn/text";
 import Link from "next/link";
 import { Intro, Code } from "./shared";
 export const metadata = { title: "Introduction" };
@@ -10,21 +11,21 @@ export default function Introduction() {
         outline.
       </Intro>
       <Code value={'<Text as="h1" variant="title-2-lg">Reading list</Text>'} />
-      <p>
+      <Text as="p">
         Start with{" "}
-        <Link className="underline" href="/docs/installation">
+        <Text as={Link} className="underline" href="/docs/installation">
           installation
-        </Link>
+        </Text>
         , then compare the{" "}
-        <Link className="underline" href="/docs/scale">
+        <Text as={Link} className="underline" href="/docs/scale">
           type scale
-        </Link>{" "}
+        </Text>{" "}
         or try a{" "}
-        <Link className="underline" href="/docs/presets">
+        <Text as={Link} className="underline" href="/docs/presets">
           preset
-        </Link>
+        </Text>
         .
-      </p>
+      </Text>
     </>
   );
 }
