@@ -4,6 +4,12 @@ import { SiteFooter, SiteHeader } from "@/components/site-chrome";
 import { INSTALL_COMMAND } from "@/lib/site";
 import { Text, type TextVariant } from "@/registry/typecn/text";
 
+const heading = {
+  as: "h2",
+  variant: "title-3-lg",
+  children: "Section heading",
+} as const;
+
 const tag = "font-mono text-xs text-muted-foreground";
 const wrap = "mx-auto max-w-[1200px] px-5 sm:px-8";
 
@@ -270,17 +276,15 @@ export default function Home() {
           </div>
           <div className="min-w-0 flex-[999_1_520px] overflow-hidden rounded-xl border border-line">
             <pre className="m-0 overflow-x-auto bg-ink p-6 font-mono text-sm leading-[1.7] text-surface">
-              {`<Text as="h2" variant="title-3-lg">
-  Section heading
+              {`<Text as="${heading.as}" variant="${heading.variant}">
+  ${heading.children}
 </Text>`}
             </pre>
             <div className="flex flex-col gap-2 bg-surface p-6">
               <span className={tag}>
-                renders &lt;h2&gt; · looks like title-3-lg
+                renders &lt;{heading.as}&gt; · looks like {heading.variant}
               </span>
-              <Text as="p" variant="title-3-lg">
-                Section heading
-              </Text>
+              <Text {...heading} />
             </div>
           </div>
         </section>
