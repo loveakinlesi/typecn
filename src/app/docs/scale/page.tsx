@@ -1,4 +1,10 @@
-import { variants, variantNames, sizeValue } from "@/registry/variants";
+import {
+  variants,
+  variantNames,
+  sizeValue,
+  VIEWPORT_MIN,
+  VIEWPORT_MAX,
+} from "@/registry/variants";
 import { Text } from "@/registry/typecn/text";
 import { Intro } from "../shared";
 export const metadata = { title: "Type scale" };
@@ -6,8 +12,9 @@ export default function Scale() {
   return (
     <>
       <Intro title="Type scale">
-        Compare all 19 variants. Sizes interpolate between 360px and 1440px
-        viewport widths. Resize the window to see the samples change.
+        Compare all {variantNames.length} variants. Fluid sizes scale between{" "}
+        {VIEWPORT_MIN}px and {VIEWPORT_MAX}px. Captions keep their size as you
+        resize the window.
       </Intro>
       {variantNames.map((name) => {
         const v = variants[name];

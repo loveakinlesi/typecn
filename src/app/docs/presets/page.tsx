@@ -28,7 +28,7 @@ export default function Presets() {
           h1
         </Text>
         <div>
-          <Text as="h2" variant="title-1-lg">
+          <Text as="h1" variant="title-1-lg">
             The quick brown fox
           </Text>
         </div>
@@ -163,12 +163,19 @@ export default function Presets() {
           label
         </Text>
         <div>
-          <Text as="label" variant="compact-md">
+          <Text as="label" htmlFor="email" variant="compact-md">
             Email address
           </Text>
+          <input
+            id="email"
+            type="email"
+            className="mt-2 block w-full max-w-sm rounded-md border border-line p-2"
+          />
         </div>
         <Code
-          value={'<Text as="label" variant="compact-md">Email address</Text>'}
+          value={
+            '<Text as="label" htmlFor="email" variant="compact-md">Email address</Text>\n<input id="email" type="email" className="mt-2 block w-full max-w-sm rounded-md border border-line p-2" />'
+          }
         />
       </section>
     </>

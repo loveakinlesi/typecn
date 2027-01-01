@@ -25,7 +25,7 @@ export function Intro({
 export function Code({ value }: { value: string }) {
   return (
     <div className="flex items-center gap-3 rounded-lg bg-sunken p-3">
-      <pre className="grow overflow-x-auto px-2 text-sm">
+      <pre className="min-w-0 grow whitespace-pre-wrap px-2 text-sm [overflow-wrap:anywhere]">
         <code>{value}</code>
       </pre>
       <CopyButton value={value} label="Copy code" />

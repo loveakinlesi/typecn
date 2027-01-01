@@ -3,24 +3,24 @@
 
 /* Site palette (TypeCN design-system artifact). Colour is not a TypeCN token. */
 :root {
-  --surface: #ffffff;
-  --surface-sunken: #f4f4f5;
-  --line: #e4e4e7;
-  --ink: #111113;
-  --ink-muted: #5f6672;
-  --accent: #c2410c;
-  --on-accent: #ffffff;
+  --surface: #fffcf6;
+  --surface-sunken: #f5efe6;
+  --line: #ded6ca;
+  --ink: #281d2a;
+  --ink-muted: #665c65;
+  --accent: #ad3622;
+  --on-accent: #fffaf1;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --surface: #0f0f11;
-    --surface-sunken: #1a1a1d;
-    --line: #2e2e33;
-    --ink: #f4f4f5;
-    --ink-muted: #a1a1aa;
-    --accent: #fb923c;
-    --on-accent: #111113;
+    --surface: #181419;
+    --surface-sunken: #241e24;
+    --line: #493d45;
+    --ink: #fff6e8;
+    --ink-muted: #c7bbc2;
+    --accent: #ff9982;
+    --on-accent: #29141b;
   }
 }
 
@@ -64,4 +64,48 @@ h3 {
 ::selection {
   background: var(--accent);
   color: var(--on-accent);
+}
+
+.hero-title {
+  font-size: min(var(--text-display-lg), 14vw);
+  letter-spacing: -0.055em;
+  text-wrap: initial;
+}
+
+.proof {
+  background: #ffbd94;
+  color: #412039;
+}
+
+.proof-lines {
+  background:
+    linear-gradient(currentColor, currentColor) center 23% / 100% 1px no-repeat,
+    linear-gradient(currentColor, currentColor) center 70% / 100% 1px no-repeat;
+  color: rgb(65 32 57 / 25%);
+}
+
+.proof-lines p {
+  color: #412039;
+}
+
+.proof select,
+.proof option {
+  color-scheme: light;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+@media (min-width: 64rem) {
+  .hero-title {
+    font-size: min(var(--text-display-lg), 6vw, 5rem);
+  }
 }

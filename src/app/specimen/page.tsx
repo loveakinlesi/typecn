@@ -35,8 +35,7 @@ export default function SpecimenPage() {
           <Text as="p" className="text-muted-foreground">
             Each row renders with the installed tokens. Resize the window: fluid
             variants scale between {VIEWPORT_MIN}px and {VIEWPORT_MAX}px, and
-            captions stay fixed. Weights, line heights and tracking are signed
-            off; sizes are the v0.1 placeholder scale.
+            captions stay fixed. The size ranges are provisional.
           </Text>
         </div>
 
@@ -46,15 +45,13 @@ export default function SpecimenPage() {
             return (
               <section
                 key={name}
-                aria-labelledby={`v-${name}`}
+                id={`v-${name}`}
+                aria-label={name}
                 className="grid gap-x-8 gap-y-3 border-t border-line py-6 md:grid-cols-[220px_1fr]"
               >
                 <dl className="m-0 grid grid-cols-[auto_1fr] content-start gap-x-3 gap-y-1 font-mono text-xs text-muted-foreground">
                   <dt className="sr-only">Variant</dt>
-                  <dd
-                    id={`v-${name}`}
-                    className="col-span-2 m-0 text-sm font-medium text-accent"
-                  >
+                  <dd className="col-span-2 m-0 text-sm font-medium text-accent">
                     {name}
                   </dd>
                   <dt>role</dt>
