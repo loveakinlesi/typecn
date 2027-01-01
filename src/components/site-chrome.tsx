@@ -2,6 +2,7 @@ import Link from "next/link";
 import { GITHUB_URL } from "@/lib/site";
 
 const navLinks = [
+  { href: "/docs", label: "Docs" },
   { href: "/#variants", label: "Variants" },
   { href: "/#api", label: "Component API" },
   { href: "/#tokens", label: "Tokens" },
