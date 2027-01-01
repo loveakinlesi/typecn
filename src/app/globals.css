@@ -3,24 +3,28 @@
 
 /* Site palette (TypeCN design-system artifact). Colour is not a TypeCN token. */
 :root {
-  --surface: #ffffff;
-  --surface-sunken: #f4f4f5;
-  --line: #e4e4e7;
-  --ink: #111113;
-  --ink-muted: #5f6672;
-  --accent: #c2410c;
+  --surface: #f8fbff;
+  --surface-sunken: #eaf1fc;
+  --line: #cad6e6;
+  --ink: #101e40;
+  --ink-muted: #485b75;
+  --accent: #204bc5;
   --on-accent: #ffffff;
+  --proof: #a2f1d7;
+  --proof-ink: #102e47;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --surface: #0f0f11;
-    --surface-sunken: #1a1a1d;
-    --line: #2e2e33;
-    --ink: #f4f4f5;
-    --ink-muted: #a1a1aa;
-    --accent: #fb923c;
-    --on-accent: #111113;
+    --surface: #0b1429;
+    --surface-sunken: #142342;
+    --line: #344868;
+    --ink: #eaf3ff;
+    --ink-muted: #afc4df;
+    --accent: #93bdff;
+    --on-accent: #071834;
+    --proof: #123f44;
+    --proof-ink: #a2f1d7;
   }
 }
 
@@ -64,4 +68,49 @@ h3 {
 ::selection {
   background: var(--accent);
   color: var(--on-accent);
+}
+
+.hero-title {
+  font-size: min(var(--text-display-lg), 14vw);
+  letter-spacing: -0.055em;
+  text-wrap: initial;
+}
+
+.proof {
+  background: var(--proof);
+  color: var(--proof-ink);
+}
+
+.proof-lines {
+  background:
+    linear-gradient(currentColor, currentColor) center 23% / 100% 1px no-repeat,
+    linear-gradient(currentColor, currentColor) center 70% / 100% 1px no-repeat;
+  color: color-mix(in srgb, var(--proof-ink) 25%, transparent);
+}
+
+.proof-lines p {
+  color: var(--proof-ink);
+}
+
+.proof select,
+.proof option {
+  color-scheme: light dark;
+  background: var(--proof);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+@media (min-width: 64rem) {
+  .hero-title {
+    font-size: min(var(--text-display-lg), 6vw, 5rem);
+  }
 }

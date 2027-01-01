@@ -28,6 +28,9 @@ const components: Record<string, Record<string, string>> = {
 for (const name of variantNames) {
   const v: VariantSpec = variants[name];
   theme[`--text-${name}`] = sizeValue(v);
+  theme[`--text-${name}--line-height`] = v.leading;
+  theme[`--text-${name}--letter-spacing`] = v.tracking;
+  theme[`--text-${name}--font-weight`] = String(v.weight);
   theme[`--leading-${name}`] = v.leading;
   theme[`--tracking-${name}`] = v.tracking;
   components[`.typecn-${name}`] = {
@@ -60,7 +63,7 @@ writeFileSync("src/registry/typecn/typecn.css", css);
 const registry = {
   $schema: "https://ui.shadcn.com/schema/registry.json",
   name: "typecn",
-  homepage: "https://github.com/loveakinlesi/typecn",
+  homepage: "https://typecn.dev",
   items: [
     {
       name: "text",
